@@ -31,5 +31,5 @@ while guesses != 0:
         guesses -= 1
         print(f"Guesses left: {guesses}")
         if guesses == 0:
-            print("The number wasn't guessed.")
+            print(f"The number wasn't guessed. The number was: {random_number_gen}")
             print("Thanks for playing!")
